@@ -26,3 +26,5 @@ Thumbs.db
 # Expo / React Native (si tu en as)
 .expo/
 .expo-shared/
+
+.next/
